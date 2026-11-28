@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack - Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="logo"><span class="logo-mark">F</span> FinTrack</div>
+        <nav>
+            <a class="active" href="#">Dashboard</a>
+            <a href="#transactions">Transactions</a>
+            <a href="#budget">Budget</a>
+            <a href="#reports">Reports</a>
+        </nav>
+        <a class="profile profile-link" href="login.html"><span class="avatar">U</span> User</a>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR FINANCE OVERVIEW</p>
+                <h1>Welcome back 👋</h1>
+                <p>Here's how your money is looking this month.</p>
+            </div>
+            <button class="primary-button">+ Add Transaction</button>
+        </section>
+
+        <section class="summary-grid">
+            <article class="summary-card income">
+                <div class="card-heading"><span>Total Income</span><span class="icon">↗</span></div>
+                <h2>₹10,000</h2>
+                <p class="change">↑ 8% <span>from last month</span></p>
+            </article>
+            <article class="summary-card expense">
+                <div class="card-heading"><span>Total Expenses</span><span class="icon">↘</span></div>
+                <h2>₹4,500</h2>
+                <p class="change">↓ 4% <span>from last month</span></p>
+            </article>
+            <article class="summary-card balance">
+                <div class="card-heading"><span>Available Balance</span><span class="icon">₹</span></div>
+                <h2>₹5,500</h2>
+                <p class="change">You're doing well!</p>
+            </article>
+        </section>
+
+        <section class="content-grid">
+            <article class="panel" id="transactions">
+                <div class="panel-title">
+                    <div><h2>Recent Transactions</h2><p>Your latest money activity</p></div>
+                    <a href="#">View all</a>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Transaction</th><th>Category</th><th>Date</th><th>Amount</th></tr></thead>
+                        <tbody>
+                            <tr><td><span class="transaction-icon green">＋</span>Monthly Allowance</td><td>Income</td><td>Nov 01</td><td class="positive">+ ₹10,000</td></tr>
+                            <tr><td><span class="transaction-icon orange">↗</span>Bus Pass</td><td>Travel</td><td>Nov 03</td><td class="negative">- ₹1,000</td></tr>
+                            <tr><td><span class="transaction-icon pink">◉</span>Lunch</td><td>Food</td><td>Nov 05</td><td class="negative">- ₹500</td></tr>
+                            <tr><td><span class="transaction-icon purple">▣</span>Shopping</td><td>Shopping</td><td>Nov 08</td><td class="negative">- ₹2,000</td></tr>
+                            <tr><td><span class="transaction-icon blue">⌂</span>Books</td><td>Education</td><td>Nov 10</td><td class="negative">- ₹1,000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <article class="panel budget-panel" id="budget">
+                <div class="panel-title"><div><h2>Monthly Budget</h2><p>November 2026</p></div><a href="#">Edit</a></div>
+                <div class="budget-total"><strong>₹4,100</strong><span>of ₹8,000 spent</span></div>
+                <div class="progress"><span></span></div>
+                <p class="budget-note">51% of your budget used</p>
+                <div class="budget-item"><div class="budget-label"><span>🍔 Food</span><span>₹1,500 / ₹2,500</span></div><div class="small-progress"><span class="food"></span></div></div>
+                <div class="budget-item"><div class="budget-label"><span>🚌 Travel</span><span>₹1,000 / ₹2,000</span></div><div class="small-progress"><span class="travel"></span></div></div>
+                <div class="budget-item"><div class="budget-label"><span>🛍️ Shopping</span><span>₹1,600 / ₹2,000</span></div><div class="small-progress"><span class="shopping"></span></div></div>
+            </article>
+        </section>
+
+        <section class="quick-actions" id="reports">
+            <h2>Quick Actions</h2>
+            <div class="action-grid">
+                <a href="#"><span>＋</span><div><strong>Add Income</strong><small>Record money received</small></div></a>
+                <a href="#"><span>↗</span><div><strong>Add Expense</strong><small>Track your spending</small></div></a>
+                <a href="#"><span>◎</span><div><strong>Set Budget</strong><small>Plan your monthly limit</small></div></a>
+            </div>
+        </section>
+        <footer>© 2026 FinTrack · Smart Personal Finance Management</footer>
+    </main>
+</body>
+</html>
